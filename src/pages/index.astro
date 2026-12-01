@@ -428,6 +428,14 @@ const personLd = {
 
   .hero__title-wrap { align-self: center; transition: opacity 0.6s, transform 0.8s var(--ease); }
   .hero__title { line-height: 0.86; letter-spacing: -0.03em; }
+  /* Keep "Mahato" clear of the Moon. The sphere's visible radius is ~0.315 of the canvas width
+     (radius 1 at distance 6, 30° fov), and the indented second line runs ~3.1em from the content edge. */
+  @media (min-width: 801px) {
+    .hero__title {
+      font-size: min(12vw, 200px,
+        (62vw - 0.315 * min(78vh, 62vw) - max(0px, (100vw - 1360px) / 2) - var(--gutter) - 40px) / 3.15);
+    }
+  }
   .hero__title > span { display: block; }
   .hero__title-2 { padding-left: 0.5em; font-style: italic; }
   .hero__role { margin-top: 28px; font-size: clamp(16px, 1.4vw, 20px); color: var(--muted); line-height: 1.4; }
