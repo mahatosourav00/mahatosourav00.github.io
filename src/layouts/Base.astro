@@ -20,6 +20,9 @@ interface Props {
   /** Share-card image: a path under /public or an absolute URL. Defaults to the site card. */
   image?: string;
   imageAlt?: string;
+  /** Share-card size in pixels. Both the site card and Article's cover crops are 1200×630. */
+  imageWidth?: number;
+  imageHeight?: number;
   /** 'article' for notes and write-ups, with their publish date. */
   type?: 'website' | 'article';
   published?: Date;
@@ -32,6 +35,8 @@ const {
   description = site.description,
   image = site.ogImage,
   imageAlt = `${site.name}: ${site.role}`,
+  imageWidth = 1200,
+  imageHeight = 630,
   type = 'website',
   published,
   jsonLd,
@@ -65,6 +70,8 @@ const rss = new URL('/rss.xml', Astro.site);
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content={String(imageWidth)} />
+    <meta property="og:image:height" content={String(imageHeight)} />
     <meta property="og:image:alt" content={imageAlt} />
     {published && <meta property="article:published_time" content={published.toISOString()} />}
     {type === 'article' && <meta property="article:author" content={site.name} />}
