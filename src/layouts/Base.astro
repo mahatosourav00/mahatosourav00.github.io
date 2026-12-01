@@ -63,6 +63,7 @@ const rss = new URL('/rss.xml', Astro.site);
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="alternate" type="application/rss+xml" title={`${site.name} · Notes`} href={rss} />
     <meta name="author" content={site.name} />
+    <meta name="google-site-verification" content={site.googleVerification} />
     <meta property="og:site_name" content={site.name} />
     <meta property="og:locale" content="en_IN" />
     <meta property="og:type" content={type} />

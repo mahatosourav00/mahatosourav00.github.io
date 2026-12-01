@@ -21,6 +21,8 @@ export const site = {
   status: 'Open to PhD positions · 2027',
   // Default 1200×630 card shown when a page is shared on WhatsApp, LinkedIn, Slack, email…
   ogImage: '/og/default.jpg',
+  // Google Search Console ownership check (public by design). Keep it: removing it loses access to Search Console.
+  googleVerification: 'EpWuT7Q-4Cb-9f6LuGJgkemPnBlNiQhcMrkPgGBvacw',
   affiliation: { name: 'National Institute of Science Education and Research (NISER)', url: 'https://www.niser.ac.in' },
   // Topics for search engines (schema.org knowsAbout)
   topics: ['Planetary science', 'Reflectance spectroscopy', 'Photometric correction', 'Hapke model', 'Chandrayaan-2 IIRS', 'Dawn VIR', 'Ceres', 'Scientific instrumentation'],
