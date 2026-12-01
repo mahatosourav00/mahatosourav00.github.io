@@ -4,7 +4,7 @@ kind: "Software"
 year: "2026"
 order: 13
 featured: true
-summary: "Turn a pile of photos into one big picture made of tiny photos, then watch it build itself as a film. Free, private, and it runs in any browser, on a phone or a computer."
+summary: "Turn a pile of photos into one big picture made of tiny photos, then watch it build itself as a film. Free, private, and runs in any browser, phone or PC."
 tags: ["Rust", "WebAssembly", "WebGPU", "Python", "OpenGL"]
 specs:
   - { k: "Web app", v: "Rust + wgpu, compiled to WebAssembly" }

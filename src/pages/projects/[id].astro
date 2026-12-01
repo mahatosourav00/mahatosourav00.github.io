@@ -29,6 +29,8 @@ const fmt = (date: Date) => date.toLocaleDateString('en-GB', { month: 'short', y
   description={d.summary}
   eyebrow={`Build · ${d.kind}`}
   back={{ href: '/projects', label: 'All builds' }}
+  section={{ name: 'Builds', href: '/projects' }}
+  tags={d.tags}
   meta={[{ k: 'Year', v: d.year }, { k: 'Type', v: d.kind }, ...(d.status === 'in-progress' ? [{ k: 'Status', v: 'In progress' }] : []), { k: 'Stack', v: d.tags.join(', ') }]}
   next={{ href: `/projects/${next.id}`, title: next.data.title }}
   cover={d.cover}

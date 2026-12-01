@@ -21,6 +21,8 @@ const grewFrom = self ? self.data.from.map((f) => ({ step: steps.find((st) => st
   description={d.summary}
   eyebrow={d.mission ? `Research · ${d.mission}` : 'Research'}
   back={{ href: '/research', label: 'All research' }}
+  section={{ name: 'Research', href: '/research' }}
+  tags={d.tags}
   meta={[
     { k: 'Role', v: d.role },
     { k: 'Where', v: d.org },

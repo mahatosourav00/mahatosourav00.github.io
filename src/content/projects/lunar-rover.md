@@ -4,7 +4,7 @@ kind: "Club / Team"
 year: "2019"
 order: 7
 featured: false
-summary: "A Pragyan-inspired, wirelessly controlled rover model with ultrasonic sensors, solar panels and a live camera, built with a team for an outreach event on the Chandrayaan-2 mission."
+summary: "A Pragyan-inspired, wireless rover model with ultrasonic sensors, solar panels and a live camera, built with a team for a Chandrayaan-2 outreach event."
 tags: ["Robotics", "Sensors", "Robotech Club", "Outreach"]
 facts:
   - { v: "Wireless", k: "remote control" }

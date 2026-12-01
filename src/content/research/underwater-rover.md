@@ -5,7 +5,7 @@ role: Project Associate
 org: SMS, IIT Bhubaneswar · Dr. S. K. Panda
 period: Apr 2026 – Jun 2026
 order: 4
-summary: Hardware for an autonomous underwater rover that inspects oil pipelines at up to 100 m depth, plus a low-cost blood-pressure monitor built by tapping raw data from consumer devices.
+summary: "Hardware for an autonomous rover that inspects underwater oil pipelines down to 100 m, plus a low-cost blood-pressure monitor using consumer devices' raw data."
 tags: [Robotics, Embedded, Sensors]
 featured: false
 ---

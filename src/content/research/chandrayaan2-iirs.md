@@ -6,7 +6,7 @@ org: SEPS, NISER · ISRO/DoS-funded
 period: Jun 2026 – Present
 order: 1
 mission: Chandrayaan-2
-summary: Building the processing pipeline for the Imaging Infrared Spectrometer on Chandrayaan-2, and a motorized goniometer that grounds its photometric correction in laboratory measurements.
+summary: "The processing pipeline for Chandrayaan-2's Imaging Infrared Spectrometer, and a motorized goniometer that grounds its photometric correction in the lab."
 tags: [Hyperspectral, Photometry, Python, Instrumentation]
 featured: true
 ---

@@ -7,7 +7,7 @@ featured: true
 facts:
   - { v: "41", k: "music-reactive effects" }
   - { v: "60 fps", k: "to WLED lights over Wi-Fi" }
-summary: "A native Android app that turns music into real-time LED effects and streams them to WLED lights over Wi-Fi, so music-reactive lamps no longer need a PC running in the background."
+summary: "A native Android app that turns music into real-time LED effects and streams them to WLED lights over Wi-Fi, so music-reactive lamps no longer need a PC."
 tags: ["Kotlin", "Android", "Audio DSP", "WLED"]
 specs:
   - { k: "Platform", v: "Android 10 or newer" }

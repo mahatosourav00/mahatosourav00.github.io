@@ -7,7 +7,7 @@ featured: false
 facts:
   - { v: "1080p", k: "virtual webcam, no OBS" }
   - { v: "16 ms", k: "of delay added by the app" }
-summary: "A Windows app that turns a GoPro HERO9 into a webcam for Zoom, Meet or Teams, without OBS: a steadier alternative to GoPro's official webcam app, with more control over the camera."
+summary: "A Windows app that turns a GoPro HERO9 into a webcam for Zoom, Meet or Teams without OBS: steadier than GoPro's official app, with more camera control."
 tags: ["Python", "Windows", "Video streaming"]
 specs:
   - { k: "Camera", v: "GoPro HERO9 Black (newer HEROs supported, untested)" }

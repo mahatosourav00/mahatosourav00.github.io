@@ -22,6 +22,7 @@ const date = d.date.toLocaleDateString('en-GB', { day: '2-digit', month: 'long',
   description={d.description}
   eyebrow={`Note · ${d.series}${d.draft ? ' · Draft, not published' : ''}`}
   back={{ href: '/notes', label: 'All notes' }}
+  section={{ name: 'Notes', href: '/notes' }}
   meta={[{ k: 'Published', v: date }, { k: 'Reading time', v: `${minutes} min` }, { k: 'Tags', v: d.tags.join(', ') }]}
   cover={d.cover}
   published={d.date}

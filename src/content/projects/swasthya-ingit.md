@@ -7,7 +7,7 @@ featured: false
 facts:
   - { v: "Auto-call", k: "the moment a doctor is free" }
   - { v: "West Bengal", k: "community health officers" }
-summary: "A browser extension that watches doctor availability on West Bengal's Swasthya Ingit telemedicine portal and calls a doctor automatically the moment one is free, built for community health officers with monthly call targets."
+summary: "A browser extension that watches West Bengal's Swasthya Ingit telemedicine portal and calls a doctor the moment one is free, for officers with call targets."
 tags: ["Browser extension", "JavaScript", "Public health"]
 specs:
   - { k: "Type", v: "Browser extension (Chrome, Edge, Brave and other Chromium browsers)" }

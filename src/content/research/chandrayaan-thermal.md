@@ -6,7 +6,7 @@ org: SEPS, NISER
 period: May 2022 – Mar 2024
 order: 3
 mission: Chandrayaan-1 & 2
-summary: A Python pipeline that removes the Moon's thermal emission from Chandrayaan-1 and 2 spectra using iterative Hapke modelling, revealing the water/hydroxyl signal underneath.
+summary: "A Python pipeline that removes the Moon's thermal emission from Chandrayaan-1 and 2 spectra with iterative Hapke modelling, revealing the water/hydroxyl signal."
 tags: [Thermal modelling, Hapke, Lunar water, Python]
 featured: true
 ---

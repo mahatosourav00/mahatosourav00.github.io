@@ -2,7 +2,7 @@
 title: FPV Cinematics
 kicker: From above
 order: 4
-intro: Flying my own quad low and fast over forests, fields, rivers and the campus, goggles on and the camera tilted forward. These are raw cuts straight from the drone, chosen for the places and the light.
+intro: "Flying my own quad low and fast over forests, fields, rivers and the campus, goggles on. Raw cuts straight from the drone, chosen for the places and the light."
 cover: ../../assets/images/fpv-cinematics/ajodhya.jpg
 gear: ["Scratch-built FPV quad", "De-cased GoPro", "Digital low-latency video link", "OpenTX radio"]
 # `video:` is a path under /public; `src:` is then its poster frame.

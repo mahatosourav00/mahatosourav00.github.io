@@ -40,6 +40,8 @@ const stats = [
 const personLd = {
   '@context': 'https://schema.org',
   '@type': 'Person',
+  // Every other page's author points at this id, so search engines tie them all to one person.
+  '@id': new URL('/#person', Astro.site).href,
   name: site.name,
   url: Astro.site?.href,
   image: new URL(portrait.src, Astro.site).href,

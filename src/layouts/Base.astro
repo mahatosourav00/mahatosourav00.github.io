@@ -37,7 +37,9 @@ const {
   jsonLd,
   footer = true,
 } = Astro.props;
-const fullTitle = title ? `${title} | ${site.name}` : `${site.name} | ${site.role}`;
+// Google cuts titles off at about 60 characters; long page titles drop the name suffix rather than lose their end.
+const suffixed = title ? `${title} | ${site.name}` : `${site.name} | ${site.role}`;
+const fullTitle = title && suffixed.length > 60 ? title : suffixed;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const ogImage = new URL(image, Astro.site);
 const rss = new URL('/rss.xml', Astro.site);

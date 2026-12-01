@@ -8,7 +8,7 @@ status: "in-progress"
 facts:
   - { v: "0.1125°", k: "smallest commanded step" }
   - { v: "Wi-Fi", k: "controlled from a phone" }
-summary: "A stepper-driven arm that will carry a spectral sensor around a sample at any angle. The first single-axis prototype already moves, holds and reports its angle from a web page."
+summary: "A stepper-driven arm that will carry a spectral sensor around a sample at any angle. The first axis already moves, holds and reports its angle from a web page."
 tags: ["ESP32", "TMC2209", "AS7341", "3D printing", "Optics"]
 specs:
   - { k: "Stage", v: "Single-axis prototype (target: incidence · emission · azimuth)" }
